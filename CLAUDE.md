@@ -34,3 +34,6 @@ Deep navy/indigo + purple background, soft lavender/pink glows, white type, fine
 
 ## Git
 Work on `main` is fine; commit small, push after each change.
+
+## Deploy
+Hosted on Vercel (project yooyoung/portfolio_space, production branch main): every push to main deploys. Live: https://portfoliospace-wheat.vercel.app. The GitHub repo is private, so the old GitHub Pages workflow was removed. Keep Next.js on a patched 15.5.x (Vercel blocks vulnerable versions).
